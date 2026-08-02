@@ -1,0 +1,35 @@
+# JoinGrowStack Website Plan
+
+## Goal
+
+Help local service businesses get more leads.
+
+## Target Customers
+
+- Plumbers
+- Electricians
+- HVAC
+- Roofers
+- Landscapers
+
+## Main Pages
+
+- Home
+- Services
+- Pricing
+- About
+- Blog
+- Contact
+
+## Home Sections
+
+- Navbar
+- Hero
+- Services
+- How It Works
+- Why Choose Us
+- Testimonials
+- Pricing
+- FAQ
+- CTA
+- Footer
